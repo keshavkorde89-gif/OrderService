@@ -1,0 +1,15 @@
+C:\Source\kk\OrderService\OrderService.Application\bin\Debug\net8.0\OrderService.Application.deps.json
+C:\Source\kk\OrderService\OrderService.Application\bin\Debug\net8.0\OrderService.Application.dll
+C:\Source\kk\OrderService\OrderService.Application\bin\Debug\net8.0\OrderService.Application.pdb
+C:\Source\kk\OrderService\OrderService.Application\bin\Debug\net8.0\OrderService.Domain.dll
+C:\Source\kk\OrderService\OrderService.Application\bin\Debug\net8.0\OrderService.Domain.pdb
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.csproj.AssemblyReference.cache
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.AssemblyInfoInputs.cache
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.AssemblyInfo.cs
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.csproj.CoreCompileInputs.cache
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderSer.7EAAA39B.Up2Date
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.dll
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\refint\OrderService.Application.dll
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\OrderService.Application.pdb
+C:\Source\kk\OrderService\OrderService.Application\obj\Debug\net8.0\ref\OrderService.Application.dll

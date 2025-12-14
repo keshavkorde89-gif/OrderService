@@ -1,0 +1,1 @@
+C:\Source\kk\OrderService\obj\Debug\docker-compose.dcproj.CoreCompileInputs.cache

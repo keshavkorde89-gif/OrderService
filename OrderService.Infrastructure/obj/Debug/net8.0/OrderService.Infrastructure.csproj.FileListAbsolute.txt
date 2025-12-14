@@ -1,0 +1,17 @@
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Infrastructure.deps.json
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Infrastructure.dll
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Infrastructure.pdb
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Application.dll
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Domain.dll
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Domain.pdb
+C:\Source\kk\OrderService\OrderService.Infrastructure\bin\Debug\net8.0\OrderService.Application.pdb
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.csproj.AssemblyReference.cache
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.AssemblyInfoInputs.cache
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.AssemblyInfo.cs
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderSer.30472D0A.Up2Date
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.dll
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\refint\OrderService.Infrastructure.dll
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\OrderService.Infrastructure.pdb
+C:\Source\kk\OrderService\OrderService.Infrastructure\obj\Debug\net8.0\ref\OrderService.Infrastructure.dll
